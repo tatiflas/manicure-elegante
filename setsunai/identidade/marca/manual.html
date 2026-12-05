@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setsunai manual da marca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: the brand book of a melancholy romance channel
+   IDEA a studio brand sheet for an anime channel, pinned frames and specs
+   PICTURE the 9:16 signature video playing beside the logo and avatar
+   COLOUR night #1a0f17 ground fixed, wine #5a1730 bands, sakura #f4b6c2 accent, gold #e9c48a for guides
+   TYPE Shippori Mincho for titles + Zen Kaku Gothic New for text
+   LAYOUT laptop: title band, video + logo/avatar side by side; phone: stacked title, video, specs */
+:root{color-scheme:dark;--bg:#1a0f17;--ink:#fff6f2;--mute:#c9b3ba;--line:#3a2430;--card:#22141e;--wine:#5a1730;--sak:#f4b6c2;--gold:#e9c48a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.wine{background:linear-gradient(180deg,#2a0f22,var(--wine))}
+h1{font:800 clamp(34px,5vw,52px)/1.05 "Shippori Mincho",serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font:800 30px/1.15 "Shippori Mincho",serif;margin:0 0 14px}
+h3{font:700 17px/1.3 "Zen Kaku Gothic New",sans-serif;margin:0 0 6px}
+p{margin:0 0 12px}
+.lede{color:var(--mute);max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+.vid{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px #0008;max-width:400px;width:100%;justify-self:center}
+.vid video{width:100%;aspect-ratio:9/16;background:#000}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.tile img{width:100%}
+.tile .cap{padding:12px 14px;font-size:14px;color:var(--mute)}
+.tile .cap b{color:var(--ink);display:block;font-size:15px}
+.wide{grid-column:1/-1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.sw{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw i{display:block;height:84px}
+.sw div{padding:12px 14px;font-size:14px;color:var(--mute)}
+.sw b{display:block;color:var(--ink);font-size:16px}
+.sw code{font:14px ui-monospace,monospace;color:var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.specs{width:100%;border-collapse:collapse;font-size:15px}
+.specs td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.specs td:first-child{color:var(--mute);width:38%}
+.type1{font:800 64px/1 "Shippori Mincho",serif}
+.type2{font:500 26px/1.2 "Shippori Mincho",serif;letter-spacing:.42em}
+.type3{font:700 22px/1.3 "Zen Kaku Gothic New",sans-serif}
+.files{columns:2 260px;padding-left:1.1em;margin:0}
+.files li{margin:4px 0;break-inside:avoid}
+.files code{color:var(--gold);font:14px ui-monospace,monospace;overflow-wrap:anywhere}
+.no li{margin:4px 0}
+.next{font:500 22px/1.4 "Shippori Mincho",serif;max-width:50ch;margin:0}
+.small{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.side{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){video{animation:none}}
+</style>
+</head>
+<body>
+<header class="band wine">
+<div class="wrap">
+<h1>Setsunai: manual da marca do canal</h1>
+<p class="lede">Direção escolhida: Pétala ao entardecer. O kanji 切, de 切ない, com uma pétala pousada no traço. Ao lado, a vinheta que fecha todos os vídeos, com o som de sino.</p>
+<div class="hero">
+ <div class="vid"><video src="web/assinatura.mp4" poster="web/assinatura-poster.webp" controls loop playsinline preload="metadata"></video></div>
+ <div class="side">
+  <div class="tile"><img src="web/logo.webp" alt="Logo Setsunai: kanji 切 branco com pétala, SETSUNAI abaixo" width="900" height="900"><div class="cap"><b>Logo principal</b>Uso em fundo escuro ou transparente</div></div>
+  <div class="tile"><img src="web/avatar.webp" alt="Avatar redondo com o kanji 切 sobre o pôr do sol" width="540" height="540"><div class="cap"><b>Avatar</b>TikTok, Instagram e YouTube</div></div>
+  <div class="tile wide"><img src="web/banner.webp" alt="Banner do YouTube com bairro ao pôr do sol e a marca Setsunai" width="1600" height="900"><div class="cap"><b>Banner do YouTube</b>2560 × 1440, marca dentro da área visível em celular e TV</div></div>
+ </div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Cores</h2>
+<div class="grid" id="pal"></div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap two">
+ <div>
+  <h2>Tipografia</h2>
+  <p class="type1">切ない</p>
+  <p class="small">Shippori Mincho ExtraBold: o símbolo e títulos de capítulo</p>
+  <p class="type2">SETSUNAI</p>
+  <p class="small">Shippori Mincho Medium, espaçamento largo: nome do canal</p>
+  <p class="type3">Por que você nunca me disse?</p>
+  <p class="small">Zen Kaku Gothic New Bold: legendas e textos na tela</p>
+  <p class="small">As duas fontes são livres para uso comercial (licença SIL OFL) e estão salvas no projeto.</p>
+ </div>
+ <div>
+  <h2>O símbolo</h2>
+  <p>切 sozinho significa "cortar". Em 切ない (setsunai), é a dor no peito de um amor que não pode acontecer: o coração cortado.</p>
+  <p>A pétala pousa sempre sobre o gancho do lado direito (刀, a "lâmina"). É a delicadeza tocando o que corta. Ela não muda de lugar e nunca é retirada.</p>
+  <h3>O que evitar</h3>
+  <ul class="no">
+   <li>Kanji em outra cor que não o creme <code>#fff6f2</code></li>
+   <li>Logo sobre fundo claro sem a sombra rosa</li>
+   <li>Esticar, girar ou trocar a fonte do símbolo</li>
+   <li>Mais de uma pétala presa ao kanji</li>
+  </ul>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap two">
+ <div class="tile" style="max-width:420px;justify-self:center"><img src="web/zonas.webp" alt="Quadro 9:16 com áreas ocupadas pelo app e legenda de exemplo" width="540" height="960"><div class="cap"><b>Zonas seguras 9:16</b>Faixas escuras: onde o TikTok e o Reels cobrem a tela</div></div>
+ <div>
+  <h2>Vídeo vertical e legendas</h2>
+  <table class="specs"><tbody>
+   <tr><td>Formato</td><td>1080 × 1920, 30 quadros/s, até 65 s por capítulo</td></tr>
+   <tr><td>Área segura</td><td>De 8% a 86% da largura e de 11% a 80% da altura. Rostos e textos ficam aqui dentro.</td></tr>
+   <tr><td>Legenda</td><td>Zen Kaku Gothic New Bold, 54 px, branca, contorno vinho <code>#5a1730</code> e sombra suave</td></tr>
+   <tr><td>Posição</td><td>Centralizada, linha de baixo em 74% da altura, no máximo 2 linhas</td></tr>
+   <tr><td>Abertura</td><td>Logo da série (próxima etapa), até 3 s</td></tr>
+   <tr><td>Fechamento</td><td>Gancho do próximo capítulo, depois a vinheta Setsunai (2 s)</td></tr>
+   <tr><td>Marca-d'água</td><td>切 pequeno no canto superior esquerdo, 60% de opacidade</td></tr>
+   <tr><td>Transição</td><td>Rajada de pétalas da direita para a esquerda, 0,5 s</td></tr>
+  </tbody></table>
+ </div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap">
+<h2>Arquivos no projeto</h2>
+<ul class="files">
+ <li><code>marca/saida/logo-fundo-escuro.png</code> 2000 px</li>
+ <li><code>marca/saida/logo-transparente.png</code> 2000 px</li>
+ <li><code>marca/saida/avatar.png</code> 1080 px</li>
+ <li><code>marca/saida/banner-youtube.png</code> 2560 × 1440</li>
+ <li><code>marca/saida/marca-dagua.png</code> 256 px</li>
+ <li><code>marca/saida/assinatura-9x16.mp4</code> 2 s com som</li>
+ <li><code>marca/saida/zonas-seguras-9x16.png</code> guia</li>
+ <li><code>marca/marca.js</code> o código que desenha tudo</li>
+</ul>
+<p class="small" style="margin-top:14px">A frase da legenda e o cenário do quadro de zonas são exemplos. Para gerar tudo de novo: <code>node setsunai/identidade/marca/render.js</code></p>
+</div>
+</section>
+
+<section class="band wine">
+<div class="wrap">
+<p class="next">Próximo passo: o nome da série. Com ele eu faço o logo da série, a abertura e a cartela de capítulo, ligados a esta marca.</p>
+</div>
+</section>
+
+<script>
+{
+const P=[["Noite","#1a0f17","Fundo principal e vinhetas"],["Vinho","#5a1730","Contorno das legendas, faixas"],["Bordô","#8a2a45","Meio do céu ao entardecer"],["Coral","#f08a7a","Luz do pôr do sol"],["Sakura","#f4b6c2","Pétalas, brilho do símbolo"],["Dourado","#e9c48a","Sol, detalhes e destaques"],["Creme","#fff6f2","O kanji e os textos claros"]];
+document.getElementById('pal').innerHTML=P.map(([n,h,u])=>`<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><code>${h}</code><br>${u}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
