@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setsunai identidade visual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;900&family=Noto+Serif+JP:wght@400;700&family=Yuji+Syuku&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: a melancholy love story, few hues, fine detail and air
+   IDEA a mood board pinned for an anime studio: three phone-sized key frames, one per direction
+   PICTURE three 9:16 frames, each a full scene with the channel mark and a subtitle line in place
+   COLOUR night ground #121014 fixed (a night world); each direction brings its own palette
+   TYPE Shippori Mincho for titles + Zen Kaku Gothic New for text
+   LAYOUT laptop: title band, three frames in a row with their notes beneath; phone: one direction per screen, stacked */
+:root{color-scheme:dark;--bg:#121014;--ink:#f3ecef;--mute:#b8aab1;--line:#2e2730;--card:#1a161c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:800 clamp(34px,5vw,52px)/1.05 "Shippori Mincho",serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font:800 28px/1.1 "Shippori Mincho",serif;margin:0 0 4px}
+h3{font:700 17px/1.3 "Zen Kaku Gothic New",sans-serif;margin:22px 0 8px}
+.lede{max-width:62ch;color:var(--mute);margin:0}
+.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.dir{display:flex;flex-direction:column}
+.phone{aspect-ratio:9/16;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px #0008;background:#000}
+.phone svg{display:block;width:100%;height:100%}
+.meta{padding-top:20px}
+.num{color:var(--mute);font-size:14px}
+.mood{color:var(--mute);margin:6px 0 0}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.chip{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.chip i{display:block;height:46px}
+.chip span{display:block;padding:6px 8px;font-size:13px;line-height:1.3}
+.chip b{display:block;font-weight:700}
+.chip code{font:13px/1.3 ui-monospace,monospace;color:var(--mute)}
+ul{margin:0;padding-left:1.1em}
+li{margin:3px 0}
+.fonts p{margin:0;font-size:15px}
+.fonts .s{font-size:26px;line-height:1.2;margin-top:2px}
+.common{border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.box p{margin:0 0 10px}
+.box p:last-child{margin:0}
+.ask{font:500 22px/1.35 "Shippori Mincho",serif;max-width:46ch;margin:0}
+.small{font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Setsunai: três caminhos para a identidade do canal</h1>
+<p class="lede">Cada direção mostra um quadro vertical 9:16, como o espectador vai ver: cenário, marca do canal e o estilo da legenda. Escolha uma, ou misture partes de duas.</p>
+
+<div class="dirs">
+ <article class="dir">
+  <div class="phone"><svg id="s1" viewBox="0 0 270 480" role="img" aria-label="Pôr do sol com pétalas caindo e o kanji 切 em branco"></svg></div>
+  <div class="meta">
+   <span class="num">Direção 1</span>
+   <h2>Pétala ao entardecer</h2>
+   <p class="mood">Saudade dourada. O fim de tarde que todo anime romântico usa no momento da confissão, com pétalas de cerejeira caindo devagar.</p>
+   <h3>Paleta</h3>
+   <div class="chips" id="p1"></div>
+   <h3>Tipografia</h3>
+   <div class="fonts"><p>Títulos: Shippori Mincho</p><p class="s" style="font-family:'Shippori Mincho';font-weight:800">切ない Setsunai</p><p style="margin-top:8px">Legendas: Zen Kaku Gothic New, negrito</p></div>
+   <h3>Símbolo e uso</h3>
+   <ul><li>O kanji 切 com uma pétala solta no último traço</li><li>Transição entre cenas: uma rajada de pétalas</li><li>Combina com: confissões, lembranças, despedidas na estação</li></ul>
+  </div>
+ </article>
+
+ <article class="dir">
+  <div class="phone"><svg id="s2" viewBox="0 0 270 480" role="img" aria-label="Cidade à noite na chuva com luzes desfocadas e o kanji 切 em azul"></svg></div>
+  <div class="meta">
+   <span class="num">Direção 2</span>
+   <h2>Chuva de neon</h2>
+   <p class="mood">Melancolia urbana. Noite, vidro molhado, luzes da cidade desfocadas: é a solidão de quem ama sem ser correspondido.</p>
+   <h3>Paleta</h3>
+   <div class="chips" id="p2"></div>
+   <h3>Tipografia</h3>
+   <div class="fonts"><p>Títulos: Zen Maru Gothic, arredondada</p><p class="s" style="font-family:'Zen Maru Gothic';font-weight:900">切ない setsunai</p><p style="margin-top:8px">Legendas: Zen Maru Gothic com brilho suave</p></div>
+   <h3>Símbolo e uso</h3>
+   <ul><li>O kanji 切 com uma gota de lágrima ao lado</li><li>Transição: gotas escorrendo pelo vidro da tela</li><li>Combina com: ciúme, segredos, brigas e reencontros</li></ul>
+  </div>
+ </article>
+
+ <article class="dir">
+  <div class="phone"><svg id="s3" viewBox="0 0 270 480" role="img" aria-label="Papel claro com círculo de pincel e selo vermelho com o kanji 切"></svg></div>
+  <div class="meta">
+   <span class="num">Direção 3</span>
+   <h2>Papel e tinta</h2>
+   <p class="mood">Elegância silenciosa. Papel japonês, pincel de tinta preta e um selo vermelho como assinatura. É a mais sóbria e atemporal das três.</p>
+   <h3>Paleta</h3>
+   <div class="chips" id="p3"></div>
+   <h3>Tipografia</h3>
+   <div class="fonts"><p>Títulos: Yuji Syuku (pincel) + Noto Serif JP</p><p class="s" style="font-family:'Yuji Syuku'">切ない <span style="font-family:'Noto Serif JP'">Setsunai</span></p><p style="margin-top:8px">Legendas: Noto Serif JP preta com contorno claro</p></div>
+   <h3>Símbolo e uso</h3>
+   <ul><li>Selo vermelho (hanko) com 切, funciona bem como avatar</li><li>Transição: tinta se espalhando pela tela</li><li>Combina com: drama familiar, romance proibido, histórias de época</li></ul>
+  </div>
+ </article>
+</div>
+</div>
+</header>
+
+<section class="band common">
+<div class="wrap grid2">
+ <div class="box">
+  <h3 style="margin-top:0">O que vale para qualquer direção</h3>
+  <p>O símbolo é o kanji 切 de 切ない (setsunai). Sozinho, ele quer dizer "cortar": o coração cortado do amor que dói.</p>
+  <p>Avatar do canal: o símbolo dentro de um círculo. Assinatura no fim dos vídeos: o símbolo se forma em cerca de 1 segundo.</p>
+  <p>Legendas centralizadas no terço de baixo da tela, longe dos botões do TikTok e do Reels, com até duas linhas.</p>
+ </div>
+ <div class="box">
+  <h3 style="margin-top:0">E a série?</h3>
+  <p>A série vai ter logo e cores próprios, mas herda a assinatura do canal. Quando você mandar o nome e a história, eu adapto a direção escolhida para ela.</p>
+  <p class="small">Os cenários, as frases e as cores destes quadros são exemplos para você comparar as direções. Nada aqui é material final.</p>
+ </div>
+</div>
+<div class="wrap" style="margin-top:36px">
+ <p class="ask">Qual direção tem mais a cara do Setsunai? Responda 1, 2 ou 3, ou diga o que gostou de cada uma.</p>
+</div>
+</section>
+
+<script>
+{
+const P={
+p1:[["Vinho","#5a1730"],["Sakura","#f4b6c2"],["Dourado","#e9c48a"],["Noite","#1a0f17"]],
+p2:[["Azul noite","#0e1a3a"],["Lágrima","#7fd6ff"],["Rosa neon","#ff5c8a"],["Asfalto","#06070f"]],
+p3:[["Papel","#f6f1e7"],["Tinta","#1b1b1f"],["Hanko","#c8102e"],["Cinza névoa","#b9b3a8"]]};
+for(const k in P)document.getElementById(k).innerHTML=P[k].map(([n,h])=>`<div class="chip"><i style="background:${h}"></i><span><b>${n}</b><code>${h}</code></span></div>`).join('');
+
+let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+const NS='http://www.w3.org/2000/svg';
+const sub=(txt,font,fill,stroke,y=388)=>`<text x="135" y="${y}" text-anchor="middle" font-family="${font}" font-weight="700" font-size="15" fill="${fill}" stroke="${stroke}" stroke-width="4" paint-order="stroke" stroke-linejoin="round">${txt}</text>`;
+
+/* 1: sunset, rooftops, petals */
+let petals='';for(let i=0;i<34;i++){const x=r()*270;let y=r()*480;if(y>80&&y<225&&x>40&&x<230)y+=150;s=.6+r()*1.1,a=r()*360;petals+=`<use href="#pet" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(0)}) scale(${s.toFixed(2)})" opacity="${(.55+r()*.45).toFixed(2)}"/>`}
+document.getElementById('s1').innerHTML=`<defs>
+<linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f22"/><stop offset=".45" stop-color="#8a2a45"/><stop offset=".72" stop-color="#f08a7a"/><stop offset="1" stop-color="#f6c98e"/></linearGradient>
+<radialGradient id="sun1"><stop offset="0" stop-color="#fff4d6"/><stop offset=".4" stop-color="#ffd59a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd59a" stop-opacity="0"/></radialGradient>
+<path id="pet" d="M0-5C3-5 5-1 3 3 2 5 0 6 0 4 0 6-2 5-3 3-5-1-3-5 0-5Z" fill="#f4b6c2"/></defs>
+<rect width="270" height="480" fill="url(#sky1)"/>
+<circle cx="135" cy="330" r="120" fill="url(#sun1)"/>
+<path d="M0 360h30v-22h26v12h22v-30h34v18h20v-10h30v26h24v-16h28v20h22v-8h34V480H0Z" fill="#3a1428"/>
+<path d="M0 392h44v-14h30v8h40v-20h36v16h28v-12h40v18h52V480H0Z" fill="#24101c"/>
+<path d="M-10 300Q135 330 280 296M-10 312Q135 344 280 308" stroke="#24101c" stroke-width="1.2" fill="none"/>
+<rect x="208" y="250" width="4" height="150" fill="#24101c"/><rect x="196" y="258" width="28" height="3" fill="#24101c"/>
+${petals}
+<rect y="0" width="270" height="480" fill="#1a0f17" opacity=".0"/>
+<text x="135" y="150" text-anchor="middle" font-family="Shippori Mincho" font-weight="800" font-size="104" fill="#fff6f2" style="filter:drop-shadow(0 0 10px #f4b6c2aa)">切</text>
+<use href="#pet" transform="translate(178 160) rotate(40) scale(2.2)"/>
+<text x="135" y="190" text-anchor="middle" font-family="Shippori Mincho" font-weight="500" font-size="19" letter-spacing="7" fill="#fff6f2">SETSUNAI</text>
+<text x="135" y="210" text-anchor="middle" font-family="Zen Kaku Gothic New" font-size="10" letter-spacing="3" fill="#f4d7dc">切ない · o amor que dói</text>
+${sub('Por que você nunca me disse?','Zen Kaku Gothic New','#fff','#5a1730',420)}`;
+
+/* 2: neon rain */
+seed=11;let rain='',bok='';
+for(let i=0;i<22;i++){const x=r()*270;let y=r()*360;if(y>60&&y<225&&x>50&&x<220)y+=160;rr=8+r()*26,c=['#ff5c8a','#7fd6ff','#ffd27f','#9b7bff'][i%4];bok+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${rr.toFixed(0)}" fill="${c}" opacity="${(.12+r()*.25).toFixed(2)}"/>`}
+for(let i=0;i<90;i++){const x=r()*290-10,y=r()*480,l=10+r()*22;rain+=`<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x-3).toFixed(1)}" y2="${(y+l).toFixed(1)}"/>`}
+let drops='';for(let i=0;i<18;i++){const x=r()*270,y=r()*480,s=1.5+r()*3.5;drops+=`<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${s.toFixed(1)}" ry="${(s*1.3).toFixed(1)}" fill="#dff4ff" opacity=".35"/><ellipse cx="${(x-s*.3).toFixed(1)}" cy="${(y-s*.4).toFixed(1)}" rx="${(s*.3).toFixed(1)}" ry="${(s*.4).toFixed(1)}" fill="#fff" opacity=".7"/>`}
+document.getElementById('s2').innerHTML=`<defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06070f"/><stop offset=".6" stop-color="#0e1a3a"/><stop offset="1" stop-color="#1b1640"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1640"/><stop offset="1" stop-color="#06070f"/></linearGradient></defs>
+<rect width="270" height="480" fill="url(#sky2)"/>
+<g opacity=".9"><rect x="10" y="150" width="50" height="230" fill="#0a1128"/><rect x="70" y="110" width="44" height="270" fill="#0c1430"/><rect x="170" y="130" width="40" height="250" fill="#0a1128"/><rect x="216" y="170" width="54" height="210" fill="#0c1430"/></g>
+<g fill="#7fd6ff" opacity=".45">${Array.from({length:26},(_,i)=>`<rect x="${[18,30,44,78,92,104,178,192,224,240,256][i%11]}" y="${160+((i*37)%190)}" width="6" height="4"/>`).join('')}</g>
+<rect x="72" y="292" width="38" height="12" rx="2" fill="#ff5c8a" opacity=".85"/>
+${bok}
+<rect y="380" width="270" height="100" fill="url(#road)"/>
+<g opacity=".35"><rect x="74" y="384" width="34" height="80" fill="#ff5c8a" opacity=".35"/><rect x="172" y="384" width="10" height="70" fill="#7fd6ff" opacity=".4"/></g>
+<g stroke="#a9dcff" stroke-width=".8" opacity=".45">${rain}</g>
+${drops}
+<text x="135" y="150" text-anchor="middle" font-family="Zen Maru Gothic" font-weight="900" font-size="96" fill="#dff4ff" style="filter:drop-shadow(0 0 12px #7fd6ff)">切</text>
+<path d="M196 92c0 0-9 12-9 18a9 9 0 0 0 18 0c0-6-9-18-9-18Z" fill="#7fd6ff" style="filter:drop-shadow(0 0 6px #7fd6ff)"/>
+<text x="135" y="190" text-anchor="middle" font-family="Zen Maru Gothic" font-weight="900" font-size="22" letter-spacing="2" fill="#ffffff">setsunai</text>
+<text x="135" y="210" text-anchor="middle" font-family="Zen Maru Gothic" font-weight="500" font-size="10" letter-spacing="3" fill="#ff8fb0">切ない · o amor que dói</text>
+<text x="135" y="420" text-anchor="middle" font-family="Zen Maru Gothic" font-weight="900" font-size="15" fill="#fff" stroke="#0e1a3a" stroke-width="4" paint-order="stroke" stroke-linejoin="round" style="filter:drop-shadow(0 0 5px #ff5c8a)">Eu fiquei te esperando na chuva.</text>`;
+
+/* 3: paper and ink */
+seed=23;let fib='';for(let i=0;i<120;i++){const x=r()*270,y=r()*480,l=4+r()*14,a=r()*180;fib+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x+l*Math.cos(a)).toFixed(1)}" y2="${(y+l*Math.sin(a)).toFixed(1)}"/>`}
+document.getElementById('s3').innerHTML=`<rect width="270" height="480" fill="#f6f1e7"/>
+<g stroke="#d9cfbd" stroke-width=".6" opacity=".7">${fib}</g>
+<path d="M60 300 Q90 286 120 290" stroke="#b9b3a8" stroke-width="1.2" fill="none"/>
+<g fill="#1b1b1f" opacity=".12"><path d="M0 400 Q40 360 80 380 T150 370 T220 385 T270 372 V480H0Z"/></g>
+<g fill="#1b1b1f" opacity=".22"><path d="M0 430 Q50 400 100 418 T190 410 T270 420 V480H0Z"/></g>
+<path d="M200 140 A72 72 0 1 1 168 82" fill="none" stroke="#1b1b1f" stroke-width="13" stroke-linecap="round" opacity=".92"/>
+<path d="M198 146 A66 66 0 1 1 170 90" fill="none" stroke="#1b1b1f" stroke-width="3" opacity=".35"/>
+<text x="135" y="174" text-anchor="middle" font-family="Yuji Syuku" font-size="86" fill="#1b1b1f">切</text>
+<g transform="translate(196 222) rotate(-4)"><rect width="34" height="34" rx="3" fill="#c8102e"/><text x="17" y="26" text-anchor="middle" font-family="Noto Serif JP" font-weight="700" font-size="22" fill="#f6f1e7">切</text></g>
+<text x="135" y="262" text-anchor="middle" font-family="Noto Serif JP" font-weight="700" font-size="20" letter-spacing="5" fill="#1b1b1f">Setsunai</text>
+<text x="135" y="282" text-anchor="middle" font-family="Noto Serif JP" font-size="10" letter-spacing="2" fill="#6d665c">o amor que dói</text>
+<text x="34" y="70" font-family="Yuji Syuku" font-size="14" fill="#c8102e" writing-mode="tb">切ない</text>
+<text x="135" y="452" text-anchor="middle" font-family="Noto Serif JP" font-weight="700" font-size="15" fill="#1b1b1f" stroke="#f6f1e7" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Algumas promessas doem.</text>`;
+}
+</script>
+</body>
+</html>
