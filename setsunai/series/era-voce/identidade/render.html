@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Shippori Mincho';font-weight:500;src:url(../../../fontes/ShipporiMincho-Medium.ttf)}
+@font-face{font-family:'Shippori Mincho';font-weight:800;src:url(../../../fontes/ShipporiMincho-ExtraBold.ttf)}
+@font-face{font-family:'Zen Kaku Gothic New';font-weight:400;src:url(../../../fontes/ZenKakuGothicNew-Regular.ttf)}
+@font-face{font-family:'Zen Kaku Gothic New';font-weight:700;src:url(../../../fontes/ZenKakuGothicNew-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body><canvas id="c"></canvas>
+<script src="../../../identidade/marca/marca.js"></script><script src="serie.js"></script><script>
+window.ready=(async()=>{for(const f of ["800 40px 'Shippori Mincho'","500 40px 'Shippori Mincho'","400 40px 'Zen Kaku Gothic New'","700 40px 'Zen Kaku Gothic New'"])await document.fonts.load(f,'切ない君だった第一話Eravocê…');return true})();
+window.frame=(name,W,H,t,opt)=>{const c=document.getElementById('c');c.width=W;c.height=H;const x=c.getContext('2d');x.clearRect(0,0,W,H);ERA_VOCE.S[name](x,W,H,t,opt||{});return c.toDataURL('image/png')};
+</script></body></html>

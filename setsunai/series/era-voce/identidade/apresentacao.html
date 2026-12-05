@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Era você identidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: title package of a romance anime series
+   IDEA the title sheet an anime studio hands to the editor: the sequence, the logo, the rules
+   PICTURE the 8.6 s demo sequence playing in a phone frame, logo and cover beside it
+   COLOUR Setsunai palette: night #1a0f17 fixed ground, wine bands, sakura accent, gold for timing
+   TYPE Shippori Mincho for titles + Zen Kaku Gothic New for text
+   LAYOUT laptop: video left, logo + cover + timing right; phone: stacked */
+:root{color-scheme:dark;--bg:#1a0f17;--ink:#fff6f2;--mute:#c9b3ba;--line:#3a2430;--card:#22141e;--sak:#f4b6c2;--gold:#e9c48a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:linear-gradient(180deg,#2a0f22,#5a1730)}
+h1{font:800 clamp(34px,5vw,52px)/1.05 "Shippori Mincho",serif;letter-spacing:-.02em;margin:0 0 10px}
+h2{font:800 28px/1.15 "Shippori Mincho",serif;margin:0 0 12px}
+p{margin:0 0 12px}
+.lede{color:var(--mute);max-width:62ch}
+.grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,3vw,40px);margin-top:26px;align-items:start}
+.vid{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px #0008;max-width:380px;width:100%;justify-self:center}
+.vid video{width:100%;aspect-ratio:9/16;background:#000}
+.right{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cap{padding:12px 14px;font-size:14px;color:var(--mute)}
+.cap b{display:block;color:var(--ink);font-size:15px}
+.wide{grid-column:1/-1;padding:18px}
+.tl{display:flex;height:44px;border-radius:10px;overflow:hidden;font-size:13px;font-weight:700;margin:10px 0 8px}
+.tl div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;color:#1a0f17}
+.legend{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+ul{margin:0;padding-left:1.1em}li{margin:4px 0}
+code{color:var(--gold);font:14px ui-monospace,monospace;overflow-wrap:anywhere}
+.next{font:500 22px/1.4 "Shippori Mincho",serif;max-width:52ch;margin:0}
+@media(max-width:820px){.grid,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.right{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap">
+<h1>Era você: identidade da série</h1>
+<p class="lede">君だった (kimi datta), "era você". Duas pétalas vêm de lados opostos e se encontram, e o título acende. É a revelação de que a pessoa esteve ali o tempo todo. A série usa a mesma paleta e as mesmas fontes do canal Setsunai.</p>
+<div class="grid">
+ <div class="vid"><video src="web/demo.mp4" poster="web/poster.webp" controls loop playsinline preload="metadata"></video></div>
+ <div class="right">
+  <div class="tile"><img src="web/logo.webp" alt="Logo Era você com 君だった na vertical e duas pétalas" width="1000" height="625"><div class="cap"><b>Logo da série</b>"Era" pequeno, "você" grande, 君だった na vertical</div></div>
+  <div class="tile"><img src="web/capa.webp" alt="Capa vertical do capítulo 1" width="540" height="960"><div class="cap"><b>Capa do capítulo</b>Os personagens entram aqui</div></div>
+  <div class="tile wide">
+   <b>Ordem no vídeo de demonstração (8,6 s)</b>
+   <div class="tl" id="tl"></div>
+   <p class="legend">Num capítulo real, a cena ocupa o espaço entre a cartela e o "Continua…".</p>
+  </div>
+ </div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap two">
+ <div>
+  <h2>Como fica um capítulo de 65 s</h2>
+  <ul id="plan"></ul>
+ </div>
+ <div>
+  <h2>Peças geradas</h2>
+  <ul>
+   <li><code>abertura-3s.mp4</code> com som</li>
+   <li><code>cartela-capitulo-1.mp4</code> 1,6 s, número e título mudam por capítulo</li>
+   <li><code>continua-2s.mp4</code> para usar por cima do último quadro da cena</li>
+   <li><code>logo-era-voce-transparente.png</code> e com fundo escuro</li>
+   <li><code>capa-capitulo-1.png</code> 1080 × 1920</li>
+  </ul>
+  <p class="legend" style="margin-top:12px">Tudo fica em <code>setsunai/series/era-voce/identidade/saida</code>. "O primeiro encontro" é um título de capítulo de exemplo.</p>
+ </div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap"><p class="next">Próximo passo: o roteiro e as referências dos personagens e ambientes. Com eles eu faço as folhas de personagem e os cenários 3D.</p></div>
+</section>
+
+<script>
+{
+const T=[["Abertura",3,"#f4b6c2"],["Capítulo",1.6,"#e9c48a"],["Continua…",2,"#f08a7a"],["Setsunai",2,"#c9b3ba"]];
+const tot=T.reduce((a,b)=>a+b[1],0);
+document.getElementById('tl').innerHTML=T.map(([n,s,c])=>`<div style="width:${s/tot*100}%;background:${c}" title="${n} ${s}s">${n}</div>`).join('');
+const P=[["Abertura","3 s"],["Cartela do capítulo","1,6 s"],["Cenas com falas","até 56,4 s"],["Continua…","2 s"],["Assinatura Setsunai","2 s"]];
+document.getElementById('plan').innerHTML=P.map(([a,b])=>`<li>${a}: <b>${b}</b></li>`).join('');
+}
+</script>
+</body>
+</html>
